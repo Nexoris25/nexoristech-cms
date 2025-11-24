@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_schema_article_schemas",
+  "info": {
+    "displayName": "articleSchema"
+  },
+  "options": {},
+  "attributes": {
+    "articleType": {
+      "type": "enumeration",
+      "enum": [
+        "BlogPosting",
+        "NewsArticle"
+      ]
+    },
+    "alternativeHeadline": {
+      "type": "string"
+    },
+    "wordCount": {
+      "type": "integer"
+    },
+    "articleSection": {
+      "type": "string"
+    },
+    "isAccessibleForFree": {
+      "type": "boolean"
+    }
+  },
+  "config": {}
+}

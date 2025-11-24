@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_schema_tech_articles",
+  "info": {
+    "displayName": "techArticleSchema"
+  },
+  "options": {},
+  "attributes": {
+    "proficiencyLevel": {
+      "type": "enumeration",
+      "enum": [
+        "Beginner",
+        "Intermediate",
+        "Expert"
+      ]
+    },
+    "dependencies": {
+      "type": "component",
+      "component": "unit.text-fied",
+      "repeatable": true
+    },
+    "operatingSystem": {
+      "type": "component",
+      "component": "unit.text-fied",
+      "repeatable": true
+    },
+    "programmingLanguage": {
+      "type": "string"
+    },
+    "runtimePlatform": {
+      "type": "string"
+    },
+    "aboutProduct": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

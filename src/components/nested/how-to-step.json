@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_nested_how_to_steps",
+  "info": {
+    "displayName": "HowTo_Step"
+  },
+  "options": {},
+  "attributes": {
+    "stepName": {
+      "type": "string"
+    },
+    "explainer": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      }
+    },
+    "media": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_schema_schema_how_tos",
+  "info": {
+    "displayName": "howToSchema"
+  },
+  "options": {},
+  "attributes": {
+    "howToName": {
+      "type": "string"
+    },
+    "howToSummary": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      }
+    },
+    "totalTime": {
+      "type": "string"
+    },
+    "toolList": {
+      "type": "component",
+      "component": "nested.how-to-tool",
+      "repeatable": true
+    },
+    "supplyList": {
+      "type": "component",
+      "component": "nested.how-to-supply",
+      "repeatable": true
+    },
+    "stepList": {
+      "type": "component",
+      "component": "nested.how-to-step",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

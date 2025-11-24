@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_unit_text_fieds",
+  "info": {
+    "displayName": "textFied"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

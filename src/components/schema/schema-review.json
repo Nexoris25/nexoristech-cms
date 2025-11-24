@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_schema_schema_reviews",
+  "info": {
+    "displayName": "reviewSchema"
+  },
+  "options": {},
+  "attributes": {
+    "itemReviewed": {
+      "type": "string"
+    },
+    "ratingValue": {
+      "type": "decimal"
+    },
+    "bestRating": {
+      "type": "integer"
+    },
+    "worstRating": {
+      "type": "integer"
+    },
+    "pros": {
+      "type": "component",
+      "component": "unit.text-fied",
+      "repeatable": true
+    },
+    "cons": {
+      "type": "component",
+      "component": "unit.text-fied",
+      "repeatable": true
+    },
+    "reviewBody": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      }
+    },
+    "datePublished": {
+      "type": "date"
+    }
+  },
+  "config": {}
+}

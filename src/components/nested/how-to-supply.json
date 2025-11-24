@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_nested_how_to_supplies",
+  "info": {
+    "displayName": "HowTo_Supply"
+  },
+  "options": {},
+  "attributes": {
+    "supply": {
+      "type": "component",
+      "component": "unit.text-fied",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

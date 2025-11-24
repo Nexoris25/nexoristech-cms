@@ -1,0 +1,81 @@
+{
+  "kind": "collectionType",
+  "collectionName": "authors",
+  "info": {
+    "singularName": "author",
+    "pluralName": "authors",
+    "displayName": "Author"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name"
+    },
+    "shortBio": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      }
+    },
+    "seoMeta": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    },
+    "richText": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      }
+    },
+    "faqs": {
+      "type": "component",
+      "component": "shared.faqs",
+      "repeatable": false
+    },
+    "socialMedia": {
+      "type": "component",
+      "component": "shared.social-links",
+      "repeatable": true
+    },
+    "role": {
+      "type": "enumeration",
+      "enum": [
+        "Technical Writer",
+        "Software Developer",
+        "SEO Specialist",
+        "Product Designer",
+        "Editor",
+        "Content Writer",
+        "Cloud Engineer"
+      ]
+    },
+    "articles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::article.article",
+      "mappedBy": "author"
+    },
+    "article": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::article.article",
+      "mappedBy": "fact_checked_by"
+    },
+    "authorSchema": {
+      "type": "component",
+      "component": "schema.author-schema",
+      "repeatable": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_nested_how_to_tools",
+  "info": {
+    "displayName": "HowTo_Tool"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "component",
+      "component": "unit.text-fied",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

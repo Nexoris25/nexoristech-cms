@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_schema_author_schemas",
+  "info": {
+    "displayName": "AuthorSchema"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "jobTitle": {
+      "type": "string",
+      "required": true
+    },
+    "linkedInUrl": {
+      "type": "string",
+      "required": true
+    },
+    "authorUrl": {
+      "type": "string",
+      "required": true
+    },
+    "profileImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "worksForOrganization": {
+      "type": "string",
+      "required": true
+    },
+    "worksForUrl": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}
