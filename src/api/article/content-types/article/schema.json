@@ -95,6 +95,9 @@
       "relation": "manyToOne",
       "target": "api::author.author",
       "inversedBy": "article"
+    },
+    "short_title": {
+      "type": "string"
     }
   }
 }
