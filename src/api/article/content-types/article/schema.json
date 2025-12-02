@@ -20,15 +20,6 @@
       "targetField": "headline",
       "required": true
     },
-    "excerpt": {
-      "type": "customField",
-      "customField": "plugin::ckeditor5.CKEditor",
-      "options": {
-        "preset": "defaultHtml",
-        "maxLengthWords": 70
-      },
-      "required": true
-    },
     "coverImage": {
       "type": "media",
       "multiple": false,
@@ -97,7 +88,16 @@
       "inversedBy": "article"
     },
     "short_title": {
-      "type": "string"
+      "type": "string",
+      "required": true
+    },
+    "tldr_summary": {
+      "type": "text",
+      "required": true
+    },
+    "excerpt": {
+      "type": "text",
+      "required": true
     }
   }
 }

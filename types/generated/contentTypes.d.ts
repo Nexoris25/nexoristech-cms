@@ -448,15 +448,7 @@ export interface ApiArticleArticle extends Struct.CollectionTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
-    excerpt: Schema.Attribute.RichText &
-      Schema.Attribute.Required &
-      Schema.Attribute.CustomField<
-        'plugin::ckeditor5.CKEditor',
-        {
-          maxLengthWords: 70;
-          preset: 'defaultHtml';
-        }
-      >;
+    excerpt: Schema.Attribute.Text & Schema.Attribute.Required;
     fact_checked_by: Schema.Attribute.Relation<
       'manyToOne',
       'api::author.author'
@@ -483,7 +475,7 @@ export interface ApiArticleArticle extends Struct.CollectionTypeSchema {
         }
       >;
     seoMeta: Schema.Attribute.Component<'shared.seo', false>;
-    short_title: Schema.Attribute.String;
+    short_title: Schema.Attribute.String & Schema.Attribute.Required;
     slug: Schema.Attribute.UID<'headline'> & Schema.Attribute.Required;
     structuredData: Schema.Attribute.DynamicZone<
       [
@@ -493,6 +485,7 @@ export interface ApiArticleArticle extends Struct.CollectionTypeSchema {
         'schema.schema-how-to',
       ]
     >;
+    tldr_summary: Schema.Attribute.Text & Schema.Attribute.Required;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
